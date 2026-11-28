@@ -1,0 +1,70 @@
+/* DealHound: dark charcoal board, hot orange accent, white deal cards. System fonts only. */
+
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: #f4f1ec; color: #1c1a17; line-height: 1.5; }
+a { color: #b33a00; }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid #ff6a00; outline-offset: 2px; }
+
+header { background: #171512; color: #fff; padding: 20px 24px 14px; }
+.brand { margin: 0; font-size: 30px; font-weight: 800; letter-spacing: -0.5px; }
+.brand a { color: #fff; text-decoration: none; }
+.brand a::before { content: "\1F50E  "; }
+.tagline { margin: 2px 0 10px; color: #ffb37a; font-size: 15px; }
+nav a { color: #ffd9bd; margin-right: 18px; text-decoration: none; font-weight: 600; }
+nav a:hover { text-decoration: underline; }
+
+main { max-width: 1080px; margin: 0 auto; padding: 20px 24px 32px; }
+h1 { font-size: 28px; margin: 6px 0 12px; }
+h2 { font-size: 19px; margin: 26px 0 8px; }
+.intro { font-size: 16px; margin: 0 0 16px; max-width: 72ch; }
+
+.filters { display: flex; flex-wrap: wrap; gap: 12px; background: #fff; border: 1px solid #ddd5ca; border-radius: 10px; padding: 14px 16px; margin-bottom: 10px; }
+.filters label { font-size: 13px; font-weight: 700; color: #5a534a; display: flex; flex-direction: column; gap: 4px; }
+.filters input, .filters select { font: inherit; padding: 8px 10px; border: 1px solid #b9b0a3; border-radius: 6px; background: #fff; min-width: 150px; }
+.count { color: #5a534a; font-size: 14px; margin: 4px 0 14px; }
+
+.deals { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+.card { background: #fff; border: 1px solid #ddd5ca; border-radius: 10px; padding: 16px 18px; }
+.card-title { font-size: 17px; font-weight: 700; color: #1c1a17; text-decoration: none; }
+.card-title:hover { text-decoration: underline; }
+.card-store { margin: 4px 0 8px; color: #5a534a; font-size: 14px; }
+.card-price { margin: 0 0 2px; font-size: 17px; }
+.card-price s { color: #8a8175; font-size: 14px; }
+.off { background: #c81e1e; color: #fff; font-size: 13px; font-weight: 700; padding: 2px 7px; border-radius: 20px; white-space: nowrap; }
+.card-save { margin: 0 0 8px; color: #1f7a33; font-weight: 600; font-size: 14px; }
+.card-signal { margin: 0 0 8px; }
+.card-checked { margin: 0 0 10px; color: #8a8175; font-size: 13px; }
+.store-link { font-weight: 700; }
+
+.signal { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.4px; padding: 3px 8px; border-radius: 20px; }
+.signal-all-time-low { background: #ffe08a; color: #6b4e00; }
+.signal-strong-price { background: #d9f2df; color: #14532d; }
+.signal-good-price { background: #dbeafe; color: #1e40af; }
+.signal-routine-sale { background: #e7e5e4; color: #57534e; }
+.empty { background: #fff; border: 1px dashed #b9b0a3; border-radius: 10px; padding: 24px; grid-column: 1 / -1; }
+
+.deal-facts { background: #fff; border: 1px solid #ddd5ca; border-radius: 10px; padding: 16px 20px; display: grid; grid-template-columns: 140px 1fr; gap: 6px 16px; }
+.deal-facts dt { font-weight: 700; color: #5a534a; }
+.deal-facts dd { margin: 0; }
+.deal-signal { background: #fff7ed; border: 1px solid #fdba74; border-radius: 10px; padding: 12px 16px; }
+.store-link.big { font-size: 18px; }
+.also, .more { background: #fff; border: 1px solid #ddd5ca; border-radius: 10px; padding: 12px 20px; }
+.also li, .more li { margin: 6px 0; }
+
+footer { background: #171512; color: #c9c2b8; padding: 18px 24px; font-size: 13px; }
+footer p { max-width: 1080px; margin: 0 auto; }
+
+@media (max-width: 860px) {
+  .deals { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+  .deal-facts { grid-template-columns: 110px 1fr; }
+}
+@media (max-width: 560px) {
+  header { padding: 16px 16px 12px; }
+  .brand { font-size: 25px; }
+  main { padding: 14px 14px 24px; }
+  .deals { grid-template-columns: 1fr; }
+  .filters input, .filters select { min-width: 0; width: 100%; }
+  .filters label { width: 100%; }
+  .deal-facts { grid-template-columns: 1fr; }
+  .deal-facts dt { margin-top: 6px; }
+}
