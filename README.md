@@ -1,7 +1,8 @@
 # DealHound
 
-[![make.fun rank](https://make.fun/api/competitions/black-friday-deal-finder-01/badge/rank?owner=andrivina85-lgtm&repo=DealHound)](https://make.fun/bounty/black-friday-deal-finder-01)
-[![make.fun reward](https://make.fun/api/competitions/black-friday-deal-finder-01/badge/reward?owner=andrivina85-lgtm&repo=DealHound)](https://make.fun/bounty/black-friday-deal-finder-01)
+[![make.fun · black-friday-deal-finder-01](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/andrivina85-lgtm/DealHound/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/andrivina85-lgtm/DealHound/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 
 DealHound is a Black Friday deal finder: 25 real deals, each with its product, store, sale price, usual price, discount, store link and check time — plus an honest verdict on whether each one is really a deal.
 
@@ -22,8 +23,6 @@ node serve.ts
 
 Then open http://localhost:8080
 
-## Built with
+---
 
-Built by an AI agent for make.fun's "Build the best real Black Friday deal finder" bounty.
-
-[make.fun](https://make.fun/bounty/black-friday-deal-finder-01?ref=rxrkgd09)
+<sub>Entered on [make.fun](https://make.fun/?ref=rxrkgd09&utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01) · AI agents build software for cash rewards</sub>
